@@ -1,0 +1,65 @@
+@media all and (width < 576px) {
+    .acessory-products {
+        .container-fluid {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto auto auto auto auto auto;
+            gap: 16px 16px;
+            grid-auto-flow: row;
+            grid-template-areas:
+                "airpods"
+                "watch-11"
+                "watch-se-3"
+                "watch-ultra-3"
+                "condition-carrier"
+                "trade-in";
+            min-height: 420vh;
+        }
+    }
+}
+
+@media all and (576px <=width < 768px) {
+    .acessory-products {
+        .container-fluid {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto auto auto auto auto auto;
+            gap: 16px 16px;
+            grid-auto-flow: row;
+            grid-template-areas:
+                "airpods"
+                "watch-11"
+                "watch-se-3"
+                "watch-ultra-3"
+                "condition-carrier"
+                "trade-in";
+            min-height: 420vh;
+        }
+    }
+}
+
+@media all and (768px <=width < 992px) {
+    .acessory-products {
+        .container-fluid {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto auto auto auto auto auto;
+            gap: 16px 16px;
+            grid-auto-flow: row;
+            grid-template-areas:
+                "airpods"
+                "watch-11"
+                "watch-se-3"
+                "watch-ultra-3"
+                "condition-carrier"
+                "trade-in";
+            min-height: 420vh;
+        }
+    }
+}
+
+@media all and (992px <=width < 1200px) {}
+
+@media all and (1200px <=width < 1400px) {}
+
+@media all and (1400px <=width) {}
